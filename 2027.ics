@@ -4,6 +4,8 @@ PRODID:-//crabkiller//Chinese Almanac 2027//ZH
 CALSCALE:GREGORIAN
 X-WR-CALNAME:2027 中国老黄历
 X-WR-TIMEZONE:Asia/Shanghai
+X-APPLE-CALENDAR-COLOR:#48D1CC
+COLOR:MediumTurquoise
 BEGIN:VEVENT
 UID:20270101@chinese-almanac-calendar.crabkiller.github.io
 DTSTAMP:20261224T044141Z
